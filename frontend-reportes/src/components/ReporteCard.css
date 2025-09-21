@@ -1,0 +1,46 @@
+.card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 2px 16px rgba(0,188,212,0.10);
+  background: #fafdff;
+  transition: transform 0.15s;
+}
+.card:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 6px 24px rgba(0,188,212,0.15);
+}
+
+.card-img-top {
+  max-height: 220px;
+  object-fit: cover;
+  border-bottom: 4px solid #00bcd4;
+}
+
+.card-title {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #00838f;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #333;
+}
+
+.badge-water {
+  background: linear-gradient(90deg, #00bcd4 60%, #4dd0e1 100%);
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.3em 0.8em;
+  border-radius: 12px;
+  margin-right: 0.5em;
+}
+
+.btn-outline-primary, .btn-outline-secondary {
+  border-radius: 12px;
+}
+
+input[disabled] {
+  background: #e0f7fa;
+}

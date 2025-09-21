@@ -1,0 +1,91 @@
+.estadistica-tarjeta.estadistica-hora-mejorada {
+  background: linear-gradient(135deg, #fffde7 80%, #fff 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(251, 192, 45, 0.08);
+  padding: 1.7rem 1.3rem 1.3rem 1.3rem;
+  border-left: 5px solid #fbc02d;
+  margin-bottom: 1.5rem;
+  min-width: 260px;
+  max-width: 350px;
+}
+
+.estadistica-tarjeta.estadistica-hora-mejorada h6 {
+  color: #fbc02d;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  letter-spacing: 0.02em;
+}
+
+.hora-icon {
+  font-size: 1.3rem;
+  filter: drop-shadow(0 2px 4px rgba(251, 192, 45, 0.15));
+}
+
+.hora-titulo {
+  font-weight: 700;
+  color: #fbc02d;
+}
+
+.estadistica-tarjeta.estadistica-hora-mejorada ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.estadistica-tarjeta.estadistica-hora-mejorada li {
+  margin-bottom: 0.7rem;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.95);
+  font-size: 1.08rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(251, 192, 45, 0.04);
+  transition: box-shadow 0.2s;
+  border-left: 6px solid #fbc02d;
+}
+
+.estadistica-tarjeta.estadistica-hora-mejorada li:hover {
+  box-shadow: 0 4px 16px rgba(251, 192, 45, 0.12);
+  background: #fffde7;
+}
+
+.hora-label {
+  font-weight: 500;
+  color: #fbc02d;
+  flex: 1;
+  text-align: left;
+}
+
+.hora-separador {
+  margin: 0 0.7rem;
+  color: #ffe082;
+  font-weight: 700;
+}
+
+.hora-total {
+  font-size: 1.15rem;
+  font-weight: 700;
+  min-width: 2.2em;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .estadistica-tarjeta.estadistica-hora-mejorada {
+    padding: 1.1rem 0.7rem;
+    min-width: 180px;
+    max-width: 100%;
+  }
+  .estadistica-tarjeta.estadistica-hora-mejorada li {
+    font-size: 0.97rem;
+    padding: 0.5rem 0.6rem;
+  }
+  .estadistica-tarjeta.estadistica-hora-mejorada h6 {
+    font-size: 1rem;
+  }
+}

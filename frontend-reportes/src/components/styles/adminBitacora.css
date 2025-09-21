@@ -1,0 +1,278 @@
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.admin-bitacora-container {
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.bitacora-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #007bff;
+}
+
+.header-info h2 {
+  margin: 0 0 8px 0;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-description {
+  margin: 0;
+  color: #6c757d;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-recargar {
+  padding: 12px 24px;
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-recargar:hover {
+  background: linear-gradient(45deg, #0056b3, #004085);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+/* ===== NAVEGACIÓN DE VISTAS ===== */
+.bitacora-navigation {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 25px;
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 15px 20px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #6c757d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.nav-btn:hover {
+  background: #f8f9fa;
+  color: #495057;
+}
+
+.nav-btn.active {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.bitacora-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.bitacora-section {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.bitacora-section:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+/* ===== ESTADOS DE CARGA Y ERROR ===== */
+.bitacora-loading,
+.bitacora-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  background: white;
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.loading-spinner {
+  font-size: 48px;
+  animation: spin 2s linear infinite;
+  margin-bottom: 20px;
+}
+
+.error-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.bitacora-loading h3,
+.bitacora-error h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.bitacora-loading p,
+.bitacora-error p {
+  margin: 0 0 20px 0;
+  color: #6c757d;
+  font-size: 16px;
+  text-align: center;
+}
+
+.btn-retry {
+  padding: 12px 24px;
+  background: linear-gradient(45deg, #dc3545, #c82333);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-retry:hover {
+  background: linear-gradient(45deg, #c82333, #a71e2a);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .admin-bitacora-container {
+    padding: 15px;
+  }
+  
+  .bitacora-header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .header-info h2 {
+    font-size: 24px;
+  }
+  
+  .bitacora-navigation {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .nav-btn {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+  
+  .bitacora-section {
+    padding: 20px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-bitacora-container {
+    padding: 10px;
+  }
+  
+  .bitacora-header {
+    padding: 15px;
+  }
+  
+  .header-info h2 {
+    font-size: 20px;
+  }
+  
+  .bitacora-section {
+    padding: 15px;
+  }
+}
+
+/* ===== ANIMACIONES ADICIONALES ===== */
+.bitacora-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== SCROLL SUAVE ===== */
+.admin-bitacora-container {
+  scroll-behavior: smooth;
+}
+
+/* ===== VARIABLES CSS ===== */
+:root {
+  --bitacora-primary: #007bff;
+  --bitacora-secondary: #6c757d;
+  --bitacora-success: #28a745;
+  --bitacora-danger: #dc3545;
+  --bitacora-warning: #ffc107;
+  --bitacora-info: #17a2b8;
+  --bitacora-light: #f8f9fa;
+  --bitacora-dark: #343a40;
+  --bitacora-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  --bitacora-radius: 15px;
+  --bitacora-transition: all 0.3s ease;
+}

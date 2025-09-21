@@ -1,0 +1,323 @@
+/* ✅ CONTENEDOR PRINCIPAL */
+.admin-reportes-container {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ✅ HEADER CON ESTADÍSTICAS */
+.reportes-header {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.header-info {
+  margin-bottom: 1.5rem;
+}
+
+.header-info h4 {
+  margin: 0 0 0.5rem 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-info p {
+  margin: 0;
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+.header-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ✅ TARJETAS DE ESTADÍSTICAS */
+.stat-card {
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #007bff;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card.pending {
+  border-left-color: #ffc107;
+  background: linear-gradient(135deg, #fff9e6, #ffffff);
+}
+
+.stat-card.pending::before {
+  background: linear-gradient(90deg, #ffc107, #e0a800);
+}
+
+.stat-card.process {
+  border-left-color: #17a2b8;
+  background: linear-gradient(135deg, #e6f9ff, #ffffff);
+}
+
+.stat-card.process::before {
+  background: linear-gradient(90deg, #17a2b8, #138496);
+}
+
+.stat-card.resolved {
+  border-left-color: #28a745;
+  background: linear-gradient(135deg, #e6ffe6, #ffffff);
+}
+
+.stat-card.resolved::before {
+  background: linear-gradient(90deg, #28a745, #1e7e34);
+}
+
+.stat-card.today {
+  border-left-color: #dc3545;
+  background: linear-gradient(135deg, #ffe6e6, #ffffff);
+}
+
+.stat-card.today::before {
+  background: linear-gradient(90deg, #dc3545, #c82333);
+}
+
+.stat-number {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #2c3e50;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #6c757d;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ✅ FILTROS SIMPLES */
+.reportes-filtros {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.filtros-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filtros-row input,
+.filtros-row select {
+  padding: 0.7rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.filtros-row input:focus,
+.filtros-row select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.filtros-row input[type="text"] {
+  flex: 2;
+  min-width: 200px;
+}
+
+.filtros-row select {
+  flex: 1;
+  min-width: 150px;
+}
+
+.filtros-row button {
+  padding: 0.7rem 1.2rem;
+  background: linear-gradient(135deg, #6c757d, #5a6268);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filtros-row button:hover {
+  background: linear-gradient(135deg, #5a6268, #495057);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+/* ✅ TABLA RESPONSIVA */
+.admin-reportes-container table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.admin-reportes-container thead tr {
+  background: linear-gradient(135deg, #495057, #6c757d);
+  color: white;
+}
+
+.admin-reportes-container thead th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.8rem;
+}
+
+.admin-reportes-container tbody tr {
+  transition: all 0.2s ease;
+}
+
+.admin-reportes-container tbody tr:hover {
+  background: #f8f9fa;
+  transform: scale(1.01);
+}
+
+.admin-reportes-container tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+/* ✅ MODAL MEJORADO */
+.admin-reportes-container [style*="position: fixed"] {
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+}
+
+.admin-reportes-container [style*="backgroundColor: white"] {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 768px) {
+  .admin-reportes-container {
+    padding: 1rem;
+  }
+
+  .header-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .filtros-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filtros-row input,
+  .filtros-row select,
+  .filtros-row button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .reportes-header,
+  .reportes-filtros {
+    padding: 1rem;
+  }
+}
+
+/* ✅ LOADING Y ESTADOS */
+.admin-reportes-container [style*="textAlign: center"] {
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin: 2rem 0;
+}
+
+.admin-reportes-container [style*="color: #dc3545"] {
+  background: linear-gradient(135deg, #f8d7da, #ffffff);
+  border-left: 4px solid #dc3545;
+}
+
+/* ✅ SCROLL PERSONALIZADO */
+.admin-reportes-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.admin-reportes-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.admin-reportes-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border-radius: 4px;
+}
+
+.admin-reportes-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #0056b3, #004085);
+}

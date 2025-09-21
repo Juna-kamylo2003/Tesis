@@ -1,0 +1,22 @@
+.estadistica-tarjeta {
+  background: #f9fbe7;
+}
+.estadistica-tarjeta h6 {
+  color: #afb42b;
+}
+.estadistica-tarjeta ul {
+  list-style: none;
+  padding: 0;
+}
+.estadistica-tarjeta li {
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+.estadistica-tarjeta b {
+  color: #afb42b;
+}

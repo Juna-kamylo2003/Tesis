@@ -1,0 +1,451 @@
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.bitacora-export-container {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 123, 255, 0.1);
+}
+
+/* ===== HEADER DE EXPORTACIÓN ===== */
+.export-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.export-header h6 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.export-subtitle {
+  color: #6c757d;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* ===== CONFIGURACIÓN DE EXPORTACIÓN ===== */
+.export-config {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.config-group {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e9ecef;
+}
+
+.config-group label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== OPCIONES DE FORMATO ===== */
+.formato-opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.formato-btn {
+  padding: 15px 20px;
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.formato-btn:hover:not(.disabled) {
+  border-color: #007bff;
+  background: #f8f9fa;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+.formato-btn.active {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  border-color: #007bff;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.formato-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #f8f9fa;
+  color: #6c757d;
+}
+
+/* ===== OPCIONES DE RANGO ===== */
+.rango-opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  color: #495057;
+}
+
+.radio-label:hover {
+  background: #f8f9fa;
+  border-color: #007bff;
+}
+
+.radio-label input[type="radio"] {
+  margin: 0;
+  cursor: pointer;
+  accent-color: #007bff;
+}
+
+.radio-label input[type="radio"]:checked + span {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* ===== OPCIONES ADICIONALES ===== */
+.opciones-adicionales {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  color: #495057;
+}
+
+.checkbox-label:hover {
+  background: #f8f9fa;
+  border-color: #007bff;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin: 0;
+  cursor: pointer;
+  accent-color: #007bff;
+}
+
+.checkbox-label input[type="checkbox"]:checked + span {
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* ===== PREVIEW DE DATOS ===== */
+.export-preview {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #e9ecef;
+}
+
+.export-preview h6 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.preview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.stat {
+  background: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  font-size: 14px;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.stat strong {
+  color: #007bff;
+  font-weight: 700;
+}
+
+/* ===== ACCIONES DE EXPORTACIÓN ===== */
+.export-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-exportar {
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #28a745, #20c997);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 200px;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-exportar:hover:not(:disabled) {
+  background: linear-gradient(45deg, #20c997, #17a2b8);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+.btn-exportar:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ===== MENSAJES DE ESTADO ===== */
+.export-warning {
+  background: linear-gradient(45deg, #fff3cd, #ffeaa7);
+  color: #856404;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ffeaa7;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.export-note {
+  background: linear-gradient(45deg, #d1ecf1, #bee5eb);
+  color: #0c5460;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #bee5eb;
+  font-size: 13px;
+  text-align: center;
+  max-width: 500px;
+}
+
+.export-note code {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #e83e8c;
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .bitacora-export-container {
+    padding: 20px;
+  }
+  
+  .export-header h6 {
+    font-size: 20px;
+  }
+  
+  .formato-opciones {
+    grid-template-columns: 1fr;
+  }
+  
+  .formato-btn {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+  
+  .preview-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .config-group {
+    padding: 15px;
+  }
+  
+  .btn-exportar {
+    padding: 12px 24px;
+    font-size: 14px;
+    min-width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bitacora-export-container {
+    padding: 15px;
+  }
+  
+  .export-header {
+    margin-bottom: 20px;
+  }
+  
+  .export-header h6 {
+    font-size: 18px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .export-config {
+    gap: 20px;
+  }
+  
+  .config-group {
+    padding: 12px;
+  }
+  
+  .radio-label,
+  .checkbox-label {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  
+  .export-note {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+/* ===== ANIMACIONES ===== */
+.config-group {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.formato-btn {
+  animation: slideInLeft 0.4s ease-out;
+}
+
+.export-preview {
+  animation: fadeInRight 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===== EFECTOS ESPECIALES ===== */
+.formato-btn.active::before {
+  content: '✓';
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.formato-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.formato-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.formato-btn:hover::after {
+  left: 100%;
+}

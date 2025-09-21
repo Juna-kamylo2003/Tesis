@@ -1,0 +1,20 @@
+.estadistica-tarjeta {
+  background: #f3e5f5;
+}
+.estadistica-tarjeta h6 {
+  color: #8e24aa;
+}
+.estadistica-tarjeta table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.estadistica-tarjeta th, .estadistica-tarjeta td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #ce93d8;
+  text-align: left;
+}
+.estadistica-tarjeta th {
+  background: #ce93d8;
+  color: #8e24aa;
+}

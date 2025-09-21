@@ -1,0 +1,91 @@
+.estadistica-tarjeta.estadistica-fecha-mejorada {
+  background: linear-gradient(135deg, #e3f2fd 80%, #fff 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(25, 118, 210, 0.08);
+  padding: 1.7rem 1.3rem 1.3rem 1.3rem;
+  border-left: 5px solid #1976d2;
+  margin-bottom: 1.5rem;
+  min-width: 260px;
+  max-width: 350px;
+}
+
+.estadistica-tarjeta.estadistica-fecha-mejorada h6 {
+  color: #1976d2;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  letter-spacing: 0.02em;
+}
+
+.fecha-icon {
+  font-size: 1.3rem;
+  filter: drop-shadow(0 2px 4px rgba(25, 118, 210, 0.15));
+}
+
+.fecha-titulo {
+  font-weight: 700;
+  color: #1976d2;
+}
+
+.estadistica-tarjeta.estadistica-fecha-mejorada ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.estadistica-tarjeta.estadistica-fecha-mejorada li {
+  margin-bottom: 0.7rem;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.95);
+  font-size: 1.08rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.04);
+  transition: box-shadow 0.2s;
+  border-left: 6px solid #1976d2;
+}
+
+.estadistica-tarjeta.estadistica-fecha-mejorada li:hover {
+  box-shadow: 0 4px 16px rgba(25, 118, 210, 0.12);
+  background: #e3f2fd;
+}
+
+.fecha-nombre {
+  font-weight: 500;
+  color: #1565c0;
+  flex: 1;
+  text-align: left;
+}
+
+.fecha-separador {
+  margin: 0 0.7rem;
+  color: #90caf9;
+  font-weight: 700;
+}
+
+.fecha-total {
+  font-size: 1.15rem;
+  font-weight: 700;
+  min-width: 2.2em;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .estadistica-tarjeta.estadistica-fecha-mejorada {
+    padding: 1.1rem 0.7rem;
+    min-width: 180px;
+    max-width: 100%;
+  }
+  .estadistica-tarjeta.estadistica-fecha-mejorada li {
+    font-size: 0.97rem;
+    padding: 0.5rem 0.6rem;
+  }
+  .estadistica-tarjeta.estadistica-fecha-mejorada h6 {
+    font-size: 1rem;
+  }
+}

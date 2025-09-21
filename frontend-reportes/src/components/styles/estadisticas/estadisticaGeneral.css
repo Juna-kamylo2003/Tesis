@@ -1,0 +1,27 @@
+.estadistica-tarjeta.estadistica-generales {
+  background: linear-gradient(135deg, #fff3e0, #ffecb3);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.estadistica-tarjeta.estadistica-generales h6 {
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+.estadistica-tarjeta.estadistica-generales ul {
+  list-style: none;
+  padding: 0;
+}
+.estadistica-tarjeta.estadistica-generales li {
+  margin-bottom: 0.7rem;
+  font-size: 1.1rem;
+  background: #fffde7;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+.estadistica-tarjeta.estadistica-generales b {
+  color: #1976d2;
+}
