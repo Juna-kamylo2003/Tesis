@@ -1,0 +1,242 @@
+/* Contenedor principal del mapa con filtros */
+.dashboard-mapa-container {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Header con título y controles */
+.mapa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.mapa-titulo {
+  color: #2d3748;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Controles de filtro */
+.filtros-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filtro-grupo {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  background: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.filtro-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-right: 0.5rem;
+}
+
+/* Checkboxes personalizados */
+.filtro-checkbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  gap: 0.5rem;
+}
+
+.filtro-checkbox input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.filtro-checkbox input:checked + .checkbox-custom {
+  background: var(--checkbox-color);
+  border-color: var(--checkbox-color);
+  color: white;
+}
+
+.checkbox-custom::after {
+  content: '✓';
+  font-size: 12px;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.filtro-checkbox input:checked + .checkbox-custom::after {
+  opacity: 1;
+}
+
+/* Colores específicos para cada estado - CORREGIDOS */
+.filtro-checkbox.pendiente {
+  --checkbox-color: #f56500;
+}
+
+.filtro-checkbox.en-proceso { /* ← CORREGIDO */
+  --checkbox-color: #3182ce;
+}
+
+.filtro-checkbox.resuelto { /* ← CORREGIDO */
+  --checkbox-color: #38a169;
+}
+
+.filtro-checkbox.todos {
+  --checkbox-color: #805ad5;
+}
+
+.filtro-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+/* Botón para limpiar filtros */
+.btn-limpiar-filtros {
+  background: linear-gradient(45deg, #e53e3e, #c53030);
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-limpiar-filtros:hover {
+  background: linear-gradient(45deg, #c53030, #9c2626);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(229, 62, 62, 0.3);
+}
+
+.btn-limpiar-filtros:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Contenedor del mapa */
+.mapa-wrapper {
+  width: 100%;
+  height: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Información de filtros activos */
+.filtros-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.filtros-activos {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.badge-filtro {
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: white;
+}
+
+.badge-filtro.pendiente {
+  background: #f56500;
+}
+
+.badge-filtro.en-proceso { /* ← CORREGIDO */
+  background: #3182ce;
+}
+
+.badge-filtro.resuelto { /* ← CORREGIDO */
+  background: #38a169;
+}
+
+.total-puntos {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mapa-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filtros-container {
+    justify-content: center;
+  }
+  
+  .filtro-grupo {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .mapa-wrapper {
+    height: 350px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-mapa-container {
+    padding: 1rem;
+  }
+  
+  .filtros-container {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .filtro-grupo {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,22 +1,153 @@
 .estadistica-tarjeta {
-  background: #e1f5fe;
+  background: linear-gradient(135deg, #f3e5f5 0%, #e8eaf6 100%);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(103, 58, 183, 0.08);
+  border: 1px solid rgba(103, 58, 183, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.estadistica-tarjeta h6 {
-  color: #0288d1;
+
+.estadistica-tarjeta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(103, 58, 183, 0.15);
 }
-.estadistica-tarjeta ul {
-  list-style: none;
-  padding: 0;
-}
-.estadistica-tarjeta li {
-  margin-bottom: 0.5rem;
-  padding: 0.5rem 0.8rem;
-  border-radius: 6px;
-  background: #ffffff;
-  font-size: 1rem;
+
+.estadistica-header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid rgba(103, 58, 183, 0.1);
 }
+
+.estadistica-tarjeta h6 {
+  color: #5e35b1;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.estadistica-badge {
+  background: linear-gradient(45deg, #673ab7, #5e35b1);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(103, 58, 183, 0.2);
+}
+
+.usuarios-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.usuario-activo-item {
+  background: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(103, 58, 183, 0.08);
+}
+
+.usuario-activo-item:hover {
+  background: #fafafa;
+  transform: translateX(4px);
+  border-color: rgba(103, 58, 183, 0.2);
+}
+
+.usuario-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.usuario-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #7986cb, #673ab7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1.2rem;
+  box-shadow: 0 2px 12px rgba(103, 58, 183, 0.3);
+}
+
+.usuario-detalles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.usuario-nombre {
+  font-weight: 600;
+  color: #5e35b1;
+  font-size: 1.1rem;
+}
+
+.actividad-breakdown {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.actividad-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.actividad-numero {
+  font-weight: 700;
+  color: #673ab7;
+  font-size: 0.9rem;
+}
+
+.actividad-tipo {
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: lowercase;
+}
+
+.separador {
+  color: #bbb;
+  font-weight: 500;
+}
+
+.total-actividad {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #5e35b1;
+  background: linear-gradient(45deg, #673ab7, #5e35b1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  min-width: 50px;
+  text-align: center;
+}
+
+/* QUITAR ESTAS LÍNEAS QUE OCULTAN ELEMENTOS ANTERIORES */
+/* .estadistica-tarjeta ul {
+  display: none;
+}
+
+.estadistica-tarjeta li {
+  display: none;
+} */
+
 .estadistica-tarjeta b {
-  color: #0288d1;
+  color: #673ab7;
 }

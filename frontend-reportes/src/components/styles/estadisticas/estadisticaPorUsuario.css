@@ -1,22 +1,115 @@
-.estadistica-tarjeta {
-  background: #f1f8e9;
+.estadistica-por-usuario {
+  background: linear-gradient(135deg, #e8f5e8 0%, #f1f8e9 100%);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(56, 142, 60, 0.08);
+  border: 1px solid rgba(56, 142, 60, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.estadistica-tarjeta h6 {
-  color: #388e3c;
+
+.estadistica-por-usuario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(56, 142, 60, 0.15);
 }
-.estadistica-tarjeta ul {
-  list-style: none;
-  padding: 0;
-}
-.estadistica-tarjeta li {
-  margin-bottom: 0.5rem;
-  padding: 0.5rem 0.8rem;
-  border-radius: 6px;
-  background: #ffffff;
-  font-size: 1rem;
+
+.estadistica-por-usuario .estadistica-header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid rgba(56, 142, 60, 0.1);
 }
-.estadistica-tarjeta b {
-  color: #388e3c;
+
+.estadistica-por-usuario .estadistica-header h6 {
+  color: #2e7d32;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.estadistica-por-usuario .estadistica-badge {
+  background: linear-gradient(45deg, #4caf50, #388e3c);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(56, 142, 60, 0.2);
+}
+
+.estadistica-por-usuario .estadistica-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.estadistica-por-usuario .usuario-item {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(56, 142, 60, 0.08);
+}
+
+.estadistica-por-usuario .usuario-item:hover {
+  background: #f8fff8;
+  transform: translateX(4px);
+  border-color: rgba(56, 142, 60, 0.2);
+}
+
+.estadistica-por-usuario .usuario-info {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.estadistica-por-usuario .usuario-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #66bb6a, #4caf50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3);
+}
+
+.estadistica-por-usuario .usuario-nombre {
+  font-weight: 500;
+  color: #2e7d32;
+  font-size: 1rem;
+}
+
+.estadistica-por-usuario .usuario-stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.estadistica-por-usuario .reportes-count {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2e7d32;
+  background: linear-gradient(45deg, #4caf50, #388e3c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.estadistica-por-usuario .reportes-label {
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }

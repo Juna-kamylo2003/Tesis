@@ -386,18 +386,36 @@ export const EstadisticaEnVivoController = {
 
   // Mapa de calor (coordenadas con cantidad de reportes)
 // Mapa de calor (coordenadas con cantidad de reportes)
+// Mapa de calor (coordenadas con cantidad de reportes y estado)
+// Mapa de calor (coordenadas con cantidad de reportes y estado)
 async mapaCalor(req: Request, res: Response) {
   try {
+    const { estados } = req.query; // ?estados=pendiente,en_proceso,resuelto ← CORREGIDO
+    
+    const whereClause: any = {
+      [Op.and]: [
+        { latitud: { [Op.not]: null } },
+        { longitud: { [Op.not]: null } }
+      ]
+    };
+
+    // Filtrar por estados si se proporcionan
+    if (estados && typeof estados === 'string') {
+      const estadosArray = estados.split(',').map(e => e.trim());
+      whereClause.estado = { [Op.in]: estadosArray };
+    }
+
     const datos = await Reporte.findAll({
       attributes: [
-        'latitud', 'longitud', 'ubicacion',
+        'latitud', 'longitud', 'ubicacion', 'estado',
         [Reporte.sequelize!.fn('COUNT', Reporte.sequelize!.col('Reporte.id')), 'total']
       ],
-      where: Reporte.sequelize!.literal('latitud IS NOT NULL AND longitud IS NOT NULL'),
-      group: ['latitud', 'longitud', 'ubicacion'],
+      where: whereClause,
+      group: ['latitud', 'longitud', 'ubicacion', 'estado'],
       order: [[Reporte.sequelize!.literal('total'), 'DESC']],
       raw: true
     });
+    
     res.json(datos);
   } catch (error) {
     console.error(error);

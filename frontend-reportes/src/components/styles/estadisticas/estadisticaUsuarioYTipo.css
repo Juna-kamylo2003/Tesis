@@ -1,20 +1,135 @@
 .estadistica-tarjeta {
-  background: #f3e5f5;
+  background: linear-gradient(135deg, #f3e5f5 0%, #fce4ec 100%);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(142, 36, 170, 0.08);
+  border: 1px solid rgba(142, 36, 170, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.estadistica-tarjeta h6 {
-  color: #8e24aa;
+
+.estadistica-tarjeta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(142, 36, 170, 0.15);
 }
-.estadistica-tarjeta table {
+
+.estadistica-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid rgba(142, 36, 170, 0.1);
+}
+
+.estadistica-header h6 {
+  color: #7b1fa2;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.estadistica-badge {
+  background: linear-gradient(45deg, #9c27b0, #8e24aa);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(142, 36, 170, 0.2);
+}
+
+.tabla-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 12px rgba(142, 36, 170, 0.05);
+}
+
+.tabla-moderna {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 1rem;
+  background: white;
 }
-.estadistica-tarjeta th, .estadistica-tarjeta td {
-  padding: 0.5rem;
-  border-bottom: 1px solid #ce93d8;
+
+.tabla-moderna thead tr {
+  background: linear-gradient(135deg, #e1bee7 0%, #ce93d8 100%);
+}
+
+.tabla-moderna th {
+  padding: 1rem 0.8rem;
   text-align: left;
+  font-weight: 600;
+  color: #4a148c;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
 }
-.estadistica-tarjeta th {
-  background: #ce93d8;
-  color: #8e24aa;
+
+.tabla-fila {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid rgba(142, 36, 170, 0.05);
+}
+
+.tabla-fila:hover {
+  background: linear-gradient(135deg, #fdf4ff 0%, #f8e8ff 100%);
+  transform: scale(1.01);
+}
+
+.tabla-moderna td {
+  padding: 0.8rem;
+  border: none;
+  vertical-align: middle;
+}
+
+.usuario-celda {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.usuario-avatar-mini {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ba68c8, #9c27b0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(156, 39, 176, 0.2);
+}
+
+.tipo-badge {
+  background: linear-gradient(45deg, #e1bee7, #ce93d8);
+  color: #4a148c;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(142, 36, 170, 0.1);
+}
+
+.total-celda {
+  text-align: center;
+}
+
+.total-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(45deg, #9c27b0, #7b1fa2);
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(123, 31, 162, 0.3);
 }

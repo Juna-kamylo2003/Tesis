@@ -1,20 +1,153 @@
 .estadistica-tarjeta {
-  background: #ffebee;
+  background: linear-gradient(135deg, #fce4ec 0%, #f8bbd9 100%);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(233, 30, 99, 0.08);
+  border: 1px solid rgba(233, 30, 99, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+.estadistica-tarjeta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.15);
+}
+
+.estadistica-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid rgba(233, 30, 99, 0.1);
+}
+
 .estadistica-tarjeta h6 {
-  color: #d32f2f;
+  color: #c2185b;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
-.estadistica-tarjeta table {
+
+.estadistica-badge {
+  background: linear-gradient(45deg, #e91e63, #c2185b);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(233, 30, 99, 0.2);
+}
+
+.tabla-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 12px rgba(233, 30, 99, 0.05);
+}
+
+.tabla-moderna {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 1rem;
+  background: white;
 }
-.estadistica-tarjeta th, .estadistica-tarjeta td {
-  padding: 0.5rem;
-  border-bottom: 1px solid #ef9a9a;
+
+.tabla-moderna thead tr {
+  background: linear-gradient(135deg, #f8bbd9 0%, #f48fb1 100%);
+}
+
+.tabla-moderna th {
+  padding: 1rem 0.8rem;
   text-align: left;
+  font-weight: 600;
+  color: #880e4f;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
 }
-.estadistica-tarjeta th {
-  background: #ef9a9a;
-  color: #d32f2f;
+
+.tabla-fila {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid rgba(233, 30, 99, 0.05);
 }
+
+.tabla-fila:hover {
+  background: linear-gradient(135deg, #fff8fa 0%, #fce4ec 100%);
+  transform: scale(1.01);
+}
+
+.tabla-moderna td {
+  padding: 0.8rem;
+  border: none;
+  vertical-align: middle;
+}
+
+.id-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(45deg, #e91e63, #c2185b);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.usuario-celda {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.usuario-avatar-mini {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f06292, #e91e63);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(233, 30, 99, 0.2);
+}
+
+.descripcion-celda {
+  color: #424242;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  max-width: 200px;
+}
+
+.reacciones-celda {
+  text-align: center;
+}
+
+.reacciones-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(45deg, #e91e63, #c2185b);
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(194, 24, 91, 0.3);
+}
+
+/* QUITAR ESTAS LÍNEAS QUE OCULTAN LAS TABLAS */
+/* .estadistica-tarjeta table {
+  display: none;
+}
+
+.estadistica-tarjeta th, .estadistica-tarjeta td {
+  display: none;
+} */
